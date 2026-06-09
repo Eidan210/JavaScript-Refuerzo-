@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicio 10 - Buscador con Autocompletado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles10.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-content">
+      <span class="header-icon">🔍</span>
+      <h1 class="header-title">Decimo Ejercicio</h1>
+      <p class="header-subtitle">
+        Ejercicio 10: Filtrado en tiempo real mediante eventos de teclado ('input') y emparejamiento interactivo de elementos dinámicos.
+      </p>
+      <a href="./index.html" class="btn-ejercicio" style="margin-top: 20px; background: transparent; border: 2px solid #ffffff;">← Volver al Inicio</a>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="card search-wrapper">
+      <span class="card-number">10</span>
+      <h3 class="card-title" style="font-size: 1.1rem;">Filtrar Lenguajes de Programación</h3>
+      <p class="card-topics" style="margin-bottom: 5px;">Escribe las primeras letras para ver el filtrado inmediato.</p>
+      
+      <div class="input-contenedor">
+        <input type="text" id="buscador-input" class="input-busqueda" placeholder="Ejemplo: Java, Python, JavaScript..." autocomplete="off" />
+        <ul id="sugerencias-menu" class="lista-sugerencias" style="display: none;"></ul>
+      </div>
+    </div>
+  </main>
+
+  <script src="decimaCard.js"></script>
+</body>
+</html>

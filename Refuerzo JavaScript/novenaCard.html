@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejercicio 09 - Temporizador Regresivo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles9.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-content">
+      <span class="header-icon">⏱️</span>
+      <h1 class="header-title">Noveno Ejercicio</h1>
+      <p class="header-subtitle">
+        Ejercicio 09: Control de flujos asíncronos repetitivos mediante el uso coordinado de setInterval y clearInterval en tiempo real.
+      </p>
+      <a href="./index.html" class="btn-ejercicio" style="margin-top: 20px; background: transparent; border: 2px solid #ffffff;">← Volver al Inicio</a>
+    </div>
+  </header>
+
+  <main class="main">
+    <div id="contenedor-timer" class="card timer-box">
+      <span class="card-number">09</span>
+      <h3 class="card-title" style="font-size: 1.2rem; margin-bottom: 15px;">Configura tu Cuenta Regresiva</h3>
+      
+      <input type="number" id="segundos-input" class="timer-input" placeholder="Ingresa los segundos (ej. 10)" min="1" />
+      <button id="btn-comenzar" class="btn-ejercicio" style="align-self: center; padding: 10px 30px;">Iniciar Conteo</button>
+      
+      <div id="tiempo-pantalla" class="timer-display">00s</div>
+    </div>
+  </main>
+
+  <script src="novenaCard.js"></script>
+</body>
+</html>
