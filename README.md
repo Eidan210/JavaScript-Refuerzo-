@@ -1,70 +1,79 @@
-# Refuerzo JavaScript
+# Refuerzo de JavaScript — 10 ejercicios de DOM y eventos
 
-Ejercicios prácticos de JavaScript para repasar DOM, eventos y localStorage.
+Colección de 10 ejercicios interactivos en **JavaScript puro** para repasar manipulación del DOM, eventos, delegación, temporizadores y persistencia con **localStorage**. Cada ejercicio es una página independiente, enlazada desde un índice común.
 
----
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![localStorage](https://img.shields.io/badge/persistencia-localStorage-555555?style=flat-square)
+![Último commit](https://img.shields.io/github/last-commit/Eidan210/JavaScript-Refuerzo-?style=flat-square&label=último%20commit)
 
-## Ejercicios
+![Índice con los 10 ejercicios](docs/indice.webp)
 
-### 01 - Cambiador de Fondo Dinámico
-Un botón que al hacerle clic cambia el color de fondo de la página a un color aleatorio en formato RGB o Hexadecimal.  
-**Temas:** eventos `click`, `Math.random()`, `style.backgroundColor`
+## El problema
 
----
-
-### 02 - Contador Incremental/Decremental
-Interfaz con un número en `0` y tres botones: Incrementar, Decrementar y Resetear.  
-**Temas:** `querySelector`, `textContent`, eventos
-
----
-
-### 03 - Validación de Formulario en Tiempo Real
-Campo de contraseña que cambia de color (verde/rojo) según si tiene 8 o más caracteres mientras el usuario escribe.  
-**Temas:** evento `input`, `classList`, condicionales
-
----
-
-### 04 - Filtrado de Lista
-Lista de elementos y un buscador que oculta los que no coincidan con lo que escribe el usuario.  
-**Temas:** `forEach`, `style.display`, `toLowerCase()`
-
----
-
-### 05 - Galería de Imágenes
-Tres miniaturas y una imagen principal. Al clicar una miniatura, la imagen principal cambia. Con un solo `addEventListener` en el contenedor padre.  
-**Temas:** delegación de eventos, `event.target`, atributos `data-*`
-
----
-
-### 06 - Generador de Tarjetas
-Array de 4-5 objetos con `nombre`, `rol` y `biografia`. JavaScript genera una tarjeta visual por cada uno e la inserta en el DOM.  
-**Temas:** `createElement`, `appendChild`, Template Literals
-
----
-
-### 07 - Dark Mode Persistente
-Botón que alterna entre modo claro y oscuro. La preferencia se guarda y se mantiene al recargar la página.  
-**Temas:** `classList.toggle`, `localStorage`
-
----
-
-### 08 - Lista de Favoritos
-Lista de productos con botón de favorito. Los favoritos se guardan y al recargar se muestran con estilo diferente.  
-**Temas:** `localStorage`, `JSON.stringify`, `JSON.parse`
-
----
-
-### 09 - Cronómetro Regresivo
-El usuario ingresa segundos y al presionar "Iniciar" arranca una cuenta regresiva. Al llegar a 0 muestra "¡Tiempo cumplido!" y cambia el estilo.  
-**Temas:** `setInterval`, `clearInterval`
-
----
-
-### 10 - Buscador con Autocompletado
-Input de búsqueda que muestra sugerencias de un array mientras el usuario escribe. Al clicar una sugerencia, se llena el input y desaparece la lista.  
-**Temas:** `filter`, creación/eliminación de elementos dinámicos
-
----
+Los conceptos del DOM se olvidan si solo se leen. Este repositorio los fija con ejercicios cortos: cada uno aísla una técnica concreta (un tipo de evento, la delegación, `setInterval`, `localStorage`) en una interfaz pequeña que se puede probar al instante.
 
 ## Tecnologías
-HTML · CSS · JavaScript (Vanilla)
+
+| Tecnología | Para qué se usa |
+| :--- | :--- |
+| **JavaScript (Vanilla)** | Eventos (`click`, `input`), delegación con `event.target`, `createElement`, `filter`, `setInterval`/`clearInterval`. |
+| **localStorage** | Preferencia de tema y lista de favoritos que sobreviven a la recarga. |
+| **HTML5 y CSS3** | Una página por ejercicio con estilos propios y la fuente Inter. |
+
+## Funciones clave
+
+| # | Ejercicio | Qué hace | Técnica |
+| :-: | :--- | :--- | :--- |
+| 01 | Cambiador de fondo | Cambia el fondo a un color al azar de una paleta de 10, con transición. | `click`, `Math.random()`, estilos en línea |
+| 02 | Contador | Incrementa, decrementa y reinicia un número. | `querySelector`, `getElementById`, `innerHTML` |
+| 03 | Validación de formulario | Al pulsar *Validar*, marca el campo en verde o rojo según tenga al menos 8 caracteres y muestra el mensaje correspondiente. | `click`, `classList`, condicionales |
+| 04 | Filtrado de lista | Oculta en vivo los elementos que no coinciden con el texto escrito. | `input`, `toLowerCase()`, `includes()`, `style.display` |
+| 05 | Galería | Cambia la imagen principal al pulsar una miniatura, con un solo listener en el contenedor. | Delegación de eventos, `data-*` |
+| 06 | Generador de tarjetas | Crea una tarjeta por cada objeto de un array de 5 perfiles. | `createElement`, template literals |
+| 07 | Modo oscuro persistente | Alterna tema claro/oscuro y recuerda la elección al recargar. | `classList.toggle`, `localStorage` |
+| 08 | Lista de favoritos | Marca productos como favoritos y los conserva entre visitas. | Delegación, `JSON.stringify`/`parse`, `localStorage` |
+| 09 | Cronómetro regresivo | Cuenta atrás desde los segundos indicados y muestra "¡Tiempo cumplido!" al llegar a cero. | `setInterval`, `clearInterval` |
+| 10 | Autocompletado | Sugiere lenguajes de programación mientras se escribe y rellena el campo al elegir uno. | `input`, `filter()`, elementos dinámicos |
+
+## Evidencias
+
+| Autocompletado (10) | Favoritos persistentes (08) |
+| :---: | :---: |
+| ![Autocompletado de lenguajes](docs/autocompletado.webp) | ![Lista de favoritos](docs/favoritos.webp) |
+
+| Modo oscuro (07) | Cronómetro regresivo (09) |
+| :---: | :---: |
+| ![Modo oscuro activado](docs/modo-oscuro.webp) | ![Cuenta atrás en marcha](docs/cronometro.webp) |
+
+## Instalación y uso
+
+Sin dependencias ni instalación:
+
+```bash
+git clone https://github.com/Eidan210/JavaScript-Refuerzo-.git
+cd JavaScript-Refuerzo-
+```
+
+Abre `Refuerzo JavaScript/index.html` en el navegador (o con **Live Server**) y entra a cada ejercicio con **Ver ejercicio**.
+
+```text
+Refuerzo JavaScript/
+├── index.html                  # Índice con las 10 tarjetas
+├── primerCard.html … decimaCard.html
+├── primeraCard.js … decimaCard.js
+└── styles.css, styles1.css … styles10.css
+```
+
+## Aprendizajes
+
+- **Elegir el evento adecuado:** `click` para acciones explícitas e `input` para reaccionar mientras el usuario escribe.
+- **Delegación de eventos:** un único listener en el contenedor, con `event.target` y atributos `data-*`, en lugar de uno por elemento.
+- **Generar interfaz desde datos:** arrays de objetos convertidos en tarjetas con `createElement` y template literals.
+- **Persistir estado en el navegador** con `localStorage`, serializando con `JSON.stringify` y recuperando con `JSON.parse`.
+- **Controlar el tiempo** con `setInterval` y limpiarlo siempre con `clearInterval`.
+
+---
+
+Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)) · Campuslands.
