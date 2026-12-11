@@ -1,12 +1,33 @@
-# Refuerzo de JavaScript — 10 ejercicios de DOM y eventos
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="Refuerzo de JavaScript" width="100%"/>
+</a>
+
+<br/>
+
+![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-A16207?style=for-the-badge&logo=javascript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-A16207?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-A16207?style=for-the-badge&logo=css&logoColor=white)
+![localStorage](https://img.shields.io/badge/persistencia-localStorage-A16207?style=for-the-badge)
+
+**Diez ejercicios interactivos en JavaScript puro.**<br/>
+DOM, eventos, delegación, temporizadores y localStorage.
+
+[El problema](#el-problema) ·
+[Tecnologías](#tecnologías) ·
+[Funciones clave](#funciones-clave) ·
+[Evidencias](#evidencias) ·
+[Instalación y uso](#instalación-y-uso) ·
+[Aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Colección de 10 ejercicios interactivos en **JavaScript puro** para repasar manipulación del DOM, eventos, delegación, temporizadores y persistencia con **localStorage**. Cada ejercicio es una página independiente, enlazada desde un índice común.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
-![localStorage](https://img.shields.io/badge/persistencia-localStorage-555555?style=flat-square)
-![Último commit](https://img.shields.io/github/last-commit/Eidan210/JavaScript-Refuerzo-?style=flat-square&label=último%20commit)
 
 ![Índice con los 10 ejercicios](docs/indice.webp)
 
@@ -74,6 +95,7 @@ Refuerzo JavaScript/
 - **Persistir estado en el navegador** con `localStorage`, serializando con `JSON.stringify` y recuperando con `JSON.parse`.
 - **Controlar el tiempo** con `setInterval` y limpiarlo siempre con `clearInterval`.
 
----
-
-Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)) · Campuslands.
+<div align="center">
+<br/>
+<sub>Desarrollado por <b>Eidan Alexander Carreño</b> (<a href="https://github.com/Eidan210">@Eidan210</a>) · Campuslands · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>
