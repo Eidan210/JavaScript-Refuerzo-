@@ -45,6 +45,11 @@ Los conceptos del DOM se olvidan si solo se leen. Este repositorio los fija con 
 
 ## Funciones clave
 
+<img src="docs/assets/features.svg" alt="DOM, eventos, temporizadores y localStorage en 10 ejercicios" width="100%"/>
+
+<details>
+<summary><b>Ver los 10 ejercicios</b></summary>
+
 | # | Ejercicio | Qué hace | Técnica |
 | :-: | :--- | :--- | :--- |
 | 01 | Cambiador de fondo | Cambia el fondo a un color al azar de una paleta de 10, con transición. | `click`, `Math.random()`, estilos en línea |
@@ -57,6 +62,8 @@ Los conceptos del DOM se olvidan si solo se leen. Este repositorio los fija con 
 | 08 | Lista de favoritos | Marca productos como favoritos y los conserva entre visitas. | Delegación, `JSON.stringify`/`parse`, `localStorage` |
 | 09 | Cronómetro regresivo | Cuenta atrás desde los segundos indicados y muestra "¡Tiempo cumplido!" al llegar a cero. | `setInterval`, `clearInterval` |
 | 10 | Autocompletado | Sugiere lenguajes de programación mientras se escribe y rellena el campo al elegir uno. | `input`, `filter()`, elementos dinámicos |
+
+</details>
 
 ## Evidencias
 
